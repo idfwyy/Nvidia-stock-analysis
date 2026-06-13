@@ -1,0 +1,16 @@
+# Jupyter checkpoints (auto-generated, no need to push)
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local virtual environments (if you create one later)
+venv/
+.venv/
+env/
